@@ -210,7 +210,7 @@ namespace InTheHand.Net.Sockets
         /// </summary>
         public void Dispose()
         {
-            _bluetoothClient.Dispose();
+            _bluetoothClient?.Dispose();
             _bluetoothClient = null;
         }
     }
