@@ -133,7 +133,7 @@ namespace InTheHand.Net.Sockets
         /// <remarks>The Close method marks the instance as disposed and requests that the associated Socket close the Bluetooth connection</remarks>
         public void Close()
         {
-            _bluetoothClient.Close();
+            _bluetoothClient?.Close();
         }
 
         /// <summary>
@@ -210,7 +210,7 @@ namespace InTheHand.Net.Sockets
         /// </summary>
         public void Dispose()
         {
-            _bluetoothClient.Dispose();
+            _bluetoothClient?.Dispose();
             _bluetoothClient = null;
         }
     }
